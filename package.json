@@ -1,0 +1,12 @@
+{
+  "name": "booth-rally",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 60-second booth game for Lantern Yard.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test tests/logic.test.mjs"
+  },
+  "license": "MIT"
+}
