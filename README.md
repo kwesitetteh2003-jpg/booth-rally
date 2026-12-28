@@ -1,5 +1,11 @@
 # Booth Rally
 
+**Live Demo:** https://booth-rally-pastorrufus5858-5739s-projects.vercel.app/  
+**Second-Monitor Booth Leaderboard:** https://booth-rally-pastorrufus5858-5739s-projects.vercel.app/?board=1  
+**Demo Video:** _[YouTube link — to be added before Devpost submission]_  
+**Hackathon:** [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://cloud9.devpost.com/) — Category 3: Event Mini Game
+
+
 A 60-second browser game for an event booth. Coach Sera calls a defense. You pick the ward and place it on the named post before the rush arrives. Waves get faster, the score updates immediately, and a local leaderboard keeps the line moving.
 
 The yard, coach, wards, art, and audio are original. The game does not use third-party trademarks or outside game assets.
@@ -60,3 +66,11 @@ This project was opened and checked in JetBrains WebStorm 2026.3.2. The WebStorm
 ## License
 
 MIT. See `LICENSE`. Font licenses are in `fonts/`.
+
+## JetBrains WebStorm Workflow
+
+This project was opened, edited, and verified in **JetBrains WebStorm 2026.3.2** (build `WS-263.9005.87`). The `.idea/` project configuration is committed at the repository root as supporting evidence. Run unit tests directly in WebStorm or via:
+
+```bash
+npm test
+```
