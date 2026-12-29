@@ -2,7 +2,7 @@
 
 **Live Demo:** https://booth-rally-pastorrufus5858-5739s-projects.vercel.app/  
 **Second-Monitor Booth Leaderboard:** https://booth-rally-pastorrufus5858-5739s-projects.vercel.app/?board=1  
-**Demo Video:** _[YouTube link — to be added before Devpost submission]_  
+**Demo Video:** [Watch the demo](https://youtu.be/6CcUEQXQtsQ)  
 **Hackathon:** [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://cloud9.devpost.com/) — Category 3: Event Mini Game
 
 
