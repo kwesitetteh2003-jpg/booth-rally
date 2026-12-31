@@ -63,6 +63,10 @@ node --test tests/logic.test.mjs
 
 This project was opened and checked in JetBrains WebStorm 2026.3.2. The WebStorm project files are included in `.idea`.
 
+## Created by
+
+**Rufus Worlanyo Gagakuma** — web developer and IT student at Ghana Communication Technology University (GCTU) in Accra, Ghana, and founder of [Trade Jotter](https://tradejotter.app), a trading journal for MetaTrader 5. Rufus designed and built Booth Rally as a solo entrant, focusing on practical tools for real people in Ghana and beyond.
+
 ## License
 
 MIT. See `LICENSE`. Font licenses are in `fonts/`.
