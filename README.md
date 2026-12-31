@@ -3,6 +3,7 @@
 **Live Demo:** https://booth-rally-pastorrufus5858-5739s-projects.vercel.app/  
 **Second-Monitor Booth Leaderboard:** https://booth-rally-pastorrufus5858-5739s-projects.vercel.app/?board=1  
 **Demo Video:** [Watch the demo](https://youtu.be/6CcUEQXQtsQ)  
+**Devpost:** https://devpost.com/software/booth-rally  
 **Hackathon:** [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://cloud9.devpost.com/) — Category 3: Event Mini Game
 
 
@@ -59,9 +60,13 @@ node --test tests/logic.test.mjs
 - `tests/logic.test.mjs` — match rules
 - `SUBMISSION.md` — hackathon write-up notes
 
-## JetBrains tool
+## JetBrains WebStorm Workflow
 
-This project was opened and checked in JetBrains WebStorm 2026.3.2. The WebStorm project files are included in `.idea`.
+This project was opened, edited, and verified in **JetBrains WebStorm 2026.3.2** (build `WS-263.9005.87`). The `.idea/` project configuration is committed at the repository root as supporting evidence. Run unit tests directly in WebStorm or via:
+
+```bash
+npm test
+```
 
 ## Created by
 
@@ -71,10 +76,3 @@ This project was opened and checked in JetBrains WebStorm 2026.3.2. The WebStorm
 
 MIT. See `LICENSE`. Font licenses are in `fonts/`.
 
-## JetBrains WebStorm Workflow
-
-This project was opened, edited, and verified in **JetBrains WebStorm 2026.3.2** (build `WS-263.9005.87`). The `.idea/` project configuration is committed at the repository root as supporting evidence. Run unit tests directly in WebStorm or via:
-
-```bash
-npm test
-```
